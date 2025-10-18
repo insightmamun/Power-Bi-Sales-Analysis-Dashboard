@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,SubCategory
+P001,Laptop,Electronics,Computing
+P002,Tablet,Electronics,Computing
+P003,Monitor,Electronics,Display
+P004,Printer,Electronics,Office Equipment
+P005,Smartphone,Electronics,Mobile
+P006,Keyboard,Accessories,Input Devices
+P007,Mouse,Accessories,Input Devices
+P008,Headphones,Accessories,Audio
+P009,Webcam,Accessories,Video
+P010,Router,Electronics,Networking
