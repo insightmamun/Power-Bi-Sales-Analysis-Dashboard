@@ -33,7 +33,7 @@ An interactive Power BI dashboard designed to analyze and forecast sales perform
 
 
 ## Project Preview
-<img width="1293" height="725" alt="Image" src="https://github.com/user-attachments/assets/455a7349-79e8-405f-8167-23aa4a0872f9" />
-<img width="1300" height="725" alt="Image" src="https://github.com/user-attachments/assets/d40d6b0b-e287-4bf5-a882-84d2fe393ece" />
-<img width="1297" height="726" alt="Image" src="https://github.com/user-attachments/assets/ad97d988-7dec-472e-84ef-c6700cb67ea6" />
+<img width="1293" height="725" alt="Image" src="https://github.com/user-attachments/assets/13883f9a-2330-4ffa-9245-c1aaf9d496bd" />
+<img width="1300" height="725" alt="Image" src="https://github.com/user-attachments/assets/5fe8a451-119a-4be0-96ab-e48f001e2c6a" />
+<img width="1297" height="726" alt="Image" src="https://github.com/user-attachments/assets/144efa78-04b1-47df-8497-e6d907615b55" />
 
